@@ -13,9 +13,6 @@ public class Main {
             return sakunaHealth;
         }
 
-        public String getSorcerer() {
-            return sorcerer;
-        }
 
         public String getSorcererName(){
             return sorcerer;
@@ -71,10 +68,8 @@ public class Main {
                 String userAttack = sc.nextLine();
                 if (userAttack.equals("a")) {
                     opponent.katanaSlice();
-                    opponent.getSakunaHealth();
                 } else if (userAttack.equals("b")) {
                     opponent.dragonBoneSlash();
-                    opponent.getSakunaHealth();
                 }
             }
 
@@ -87,10 +82,8 @@ public class Main {
                 String userAttack = sc.nextLine();
                 if(userAttack.equals("a")) {
                     opponent.blackFlash();
-                    opponent.getSakunaHealth();
                 } else if(userAttack.equals("b")){
                     opponent.piercingBlood();
-                    opponent.getSakunaHealth();
                 }
             }
 
@@ -102,16 +95,14 @@ public class Main {
                 String userAttack = sc.nextLine();
                 if(userAttack.equals("a")) {
                     opponent.rikaPunch();
-                    opponent.getSakunaHealth();
                 } else if(userAttack.equals("b")){
                     opponent.authenticLove();
-                    opponent.getSakunaHealth();
                 }
             }
 
             //display results
             if(opponent.sakunaHealth <= 0){
-                System.out.println("Sakuna has been defeated");
+                System.out.println("Sakuna has been defeated!");
             } else if (opponent.sakunaHealth > 0) {
                 System.out.println("Sakuna's health is " + opponent.sakunaHealth + "%!\n" + "Keep going you're not done yet!");
             }
