@@ -1,56 +1,16 @@
 package org.example;
 import java.util.Scanner;
 
+
 public class Main {
-    public static class Fighter{
-
-        private String sorcerer;
-        private int sakunaHealth;
 
 
-        //getters- retrieve fields
-        public int getSakunaHealth() {
-            return sakunaHealth;
-        }
-
-
-        public String getSorcererName(){
-            return sorcerer;
-        }
-
-        //setters - update fields
-        public void setSorcerer(String sorcerer) {
-            this.sorcerer = sorcerer;
-        }
-
-        public void setSakunaHealth(int sakunaHealth) {
-            this.sakunaHealth = sakunaHealth;
-        }
-
-        //Special attacks
-
-             //Maki
-        public void katanaSlice(){sakunaHealth -= 30;}
-        public void dragonBoneSlash(){sakunaHealth -= 20;}
-
-             //yuta
-        public void authenticLove(){sakunaHealth -= 60;}
-        public void rikaPunch(){sakunaHealth -= 15;}
-
-            //yuji
-        public void blackFlash(){sakunaHealth -= 60;}
-        public void piercingBlood(){
-            sakunaHealth -= 25;
-            }
-
-    }
     public static void main(String[] args) {
 
         //fighter class object, needed to access methods and attributes of class
         Fighter opponent = new Fighter();
 
-        //set sakuna's health to 100
-        opponent.setSakunaHealth(100);
+
         Scanner sc = new Scanner(System.in);
 
         do {
@@ -90,7 +50,7 @@ public class Main {
             //control flow for Yuta
             if(userSorcerer == 3){
                 opponent.setSorcerer("Yuta");
-                System.out.println("You chose "+opponent.getSorcererName()+"!"+" With Rika by his side, he'll be unstaoppable!");
+                System.out.println("You chose "+opponent.getSorcererName()+"!"+" With Rika by his side, he'll be unstoppable!");
                 System.out.println("Choose your attack: a. Domain Expansion: Authentic Love b. Rika's Punch");
                 String userAttack = sc.nextLine();
                 if(userAttack.equals("a")) {
@@ -101,10 +61,10 @@ public class Main {
             }
 
             //display results
-            if(opponent.sakunaHealth <= 0){
+            if(opponent.getSakunaHealth() <= 0){
                 System.out.println("Sakuna has been defeated!");
-            } else if (opponent.sakunaHealth > 0) {
-                System.out.println("Sakuna's health is " + opponent.sakunaHealth + "%!\n" + "Keep going you're not done yet!");
+            } else if (opponent.getSakunaHealth() > 0) {
+                System.out.println("Sakuna's health is " + opponent.getSakunaHealth() + "%!\n" + "Keep going you're not done yet!");
             }
 
 
