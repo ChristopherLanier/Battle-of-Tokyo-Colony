@@ -1,6 +1,8 @@
 package org.example;
 
-public class Fighter {
+public class Fighter implements fighterInterface {
+    //contract('implements') has been signed, methods must match interface implemted
+
     private String sorcerer;
     private int sakunaHealth;
 
